@@ -1,0 +1,22 @@
+# 依赖
+node_modules/
+.venv/
+__pycache__/
+
+# 下载和生成的东西
+engine/cache/
+engine/data/world.json
+build/
+out/
+examples/*/tryout/*.jpg
+
+# 自己的项目和音乐不进仓库，免得把有版权的歌传上来
+projects/*
+!projects/README.md
+music/*
+!music/demo.m4a
+!music/README.md
+
+# 系统文件
+.DS_Store
+Thumbs.db

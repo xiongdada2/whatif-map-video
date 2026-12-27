@@ -1,0 +1,22 @@
+{
+  "name": "whatif-map-video",
+  "version": "1.8.0",
+  "description": "把一个“假如……”话题和一首歌，做成卡点的地图推演短视频：提示词、手册、检查和渲染程序",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@expo-google-fonts/jetbrains-mono": "0.4.1",
+    "@expo-google-fonts/noto-sans-sc": "0.4.4",
+    "@expo-google-fonts/noto-serif-sc": "0.4.4",
+    "@expo-google-fonts/saira-condensed": "0.4.1",
+    "@napi-rs/canvas": "1.2.1",
+    "all-the-cities": "3.1.0",
+    "flag-icons": "7.10.0",
+    "polygon-clipping": "0.15.7",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  }
+}

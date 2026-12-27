@@ -1,0 +1,11 @@
+name: 想加点什么
+description: 新的画法、新的检查、文档哪里看不懂
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 想要什么
+      description: 说说你在做什么片子，卡在哪里，希望它怎么做
+    validations:
+      required: true

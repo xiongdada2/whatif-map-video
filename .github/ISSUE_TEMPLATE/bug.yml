@@ -1,0 +1,25 @@
+name: 出错了
+description: 装不上、跑不动、画面不对
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 你跑了哪条命令，完整的报错是什么。画面不对就贴一张图
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: python kit.py doctor 的输出
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: 系统
+      placeholder: Windows 11 / macOS 15 / Ubuntu 24.04
+    validations:
+      required: true

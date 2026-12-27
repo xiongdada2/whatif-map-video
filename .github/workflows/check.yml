@@ -1,0 +1,43 @@
+name: 检查
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - name: 装 ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: 装依赖
+        run: |
+          pip install -r requirements.txt
+          npm ci --ignore-scripts
+      - name: 生成地图底图，检查环境
+        run: |
+          python kit.py setup
+          python kit.py doctor
+      - name: 示例剧本和中国地图检查
+        run: |
+          python kit.py script example_cable
+          python kit.py china example_cable
+      - name: 试画范例部件
+        run: python kit.py try example_parts
+      - name: 10 秒短片从头做到尾
+        run: python tests/smoke.py
