@@ -108,3 +108,5 @@ python kit.py analyze your_project music/your_song.m4a
 The code, prompts, docs and demo track are under the [MIT license](LICENSE). **MIT does not cover the third-party data, fonts and libraries**, which keep their own licenses. The upstream source of the South China Sea line and reef data is not fully clear, so check it yourself before commercial use. Details are in [NOTICE.md](NOTICE.md) (Chinese).
 
 To take part, see [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md). Both are in Chinese, and issues in English are welcome.
+
+Community: [LINUX DO](https://linux.do)
