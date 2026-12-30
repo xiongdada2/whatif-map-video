@@ -107,3 +107,5 @@ python kit.py analyze 你的项目名 music/你的歌.m4a
 代码、提示词、文档和示例音乐用 [MIT](LICENSE) 许可。**MIT 不覆盖第三方的数据、字体和程序库**，它们各按自己的许可，其中断续线和岛礁数据的上游来源不够清楚，商用前请自己核实，详见 [NOTICE.md](NOTICE.md)。
 
 想参与请看 [CONTRIBUTING.md](CONTRIBUTING.md)，改过什么见 [CHANGELOG.md](CHANGELOG.md)。
+
+交流社区：[LINUX DO](https://linux.do)
